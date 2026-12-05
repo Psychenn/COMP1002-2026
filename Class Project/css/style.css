@@ -1,28 +1,49 @@
-@font-face {
-    font-family: HalfLife;
-    src: url("../font/Headhumper.ttf");
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    @font-face: {
+        @font-family: "title-font";
+        src: url("../fonts/Headhumper.ttf") format('embedded-opentype');
+    }
 }
 
-body{
+body {
+    font-family: trebuchet, sans-serif;
     background-color: #000000;
     color: #ff6600;
     background-image: url("../img/background.png");
     background-repeat: no-repeat;
-    background-position: cover;
-    background-size: 100%;
-    font-family: Trebuchet MS, sans-serif;
+    background-position: center;
+    background-size: 100% 100%;
 }
 
-body > h1{
-    color: #ff6600;
-    font-family: HalfLife;
+body > main > h1 {
+    font-family: "title-font";
+    font-size: 6rem;
+    text-align: center;
+    margin-top: 2rem;
 }
 
-body > h2{
-
+body > main > h2 {
+    font-family: "title-font";
+    font-size: 3rem;
+    text-align: center;
+    margin-top: 1rem;
+    margin-left: 4rem;
+    margin-right: 4rem;
 }
 
-body > buy-button{
-    background-color: #ff6600;
-    color:#001eff;
+body > main > p {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+body > main > h3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    size: 20%
 }
