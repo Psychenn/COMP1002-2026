@@ -1,0 +1,28 @@
+@font-face {
+    font-family: HalfLife;
+    src: url("../font/Headhumper.ttf");
+}
+
+body{
+    background-color: #000000;
+    color: #ff6600;
+    background-image: url("../img/background.png");
+    background-repeat: no-repeat;
+    background-position: cover;
+    background-size: 100%;
+    font-family: Trebuchet MS, sans-serif;
+}
+
+body > h1{
+    color: #ff6600;
+    font-family: HalfLife;
+}
+
+body > h2{
+
+}
+
+body > buy-button{
+    background-color: #ff6600;
+    color:#001eff;
+}
