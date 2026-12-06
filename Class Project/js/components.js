@@ -1,4 +1,4 @@
-const siteName = "Half Life 25th Anniversary";
+const siteName = "Half Life";
 const navLinks = [
   {label: "Home", href: "home.html", page: "home"},
   {label: "About", href: "about.html", page: "about"},
