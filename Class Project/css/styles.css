@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #ff6600;
+    }
+
+    header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 2rem;
+        background-color: #000000;
+    }
+
+       body {
+        font-family: trebuchet, sans-serif;
+        background-color: #000000;
+        background-image: url("../img/background.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+    }
+
+    footer {
+        margin:1% 1% 1% 1%;
+        position: relative;
+        color:#55cefd
+    }
+
+    footer > span {
+        color: #f6aab7;
+    }
+
+    footer > span2 {
+        color: #ffffff;
+    }

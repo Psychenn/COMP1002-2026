@@ -4,13 +4,13 @@ const pageMeta = {
         title: "Home",
         description: "This is the main page of the site"
     },
-    about: {
-        title: "About",
-        description: "This is the about page of the site"
-    },
     contact: {
         title: "Contact",
         description: "This is the contact page of the site"
+    },
+      spin: {
+        title: "Spin",
+        description: "This is the page with the spinning bullsquid"
     }
 };
 const ctaContent = {
@@ -20,17 +20,17 @@ const ctaContent = {
     buttonText: "Home",
     link: "home.html"
   },
-  about: {
-    heading: "",
-    text: "",
-    buttonText: "About",
-    link: "about.html"
-  },
   contact: {
     heading: "",
     text: "",
     buttonText: "Contact",
     link: "contact.html"
+  },
+    spin: {
+    heading: "",
+    text: "",
+    buttonText: "Spin",
+    link: "spin.html"
   }
 }
 const meta = pageMeta[page];

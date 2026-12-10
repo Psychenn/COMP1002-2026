@@ -1,14 +1,13 @@
 const siteName = "Half Life";
 const navLinks = [
   {label: "Home", href: "home.html", page: "home"},
-  {label: "About", href: "about.html", page: "about"},
-  {label: "Contact", href: "contact.html", page: "contact"}
+  {label: "Contact", href: "contact.html", page: "contact"},
+  {label: "Spin", href: "spin.html", page: "spin"}
 ];
 function escapeAttribute(text){
   return String(text).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
 }
 function createMetadata(title, description, robots = "index, nofollow"){
-  // every page title end with the site name for example "About | Bright Bean Coffee"
   const fullTitle = `${title} | ${siteName}`;
   return `
     <meta charset="UTF-8">
