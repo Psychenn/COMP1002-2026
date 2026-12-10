@@ -23,6 +23,11 @@
         background-size: cover;
     }
 
+    body > video{
+        box-align: center;
+        block-size: cover;
+    }
+
     footer {
         margin:1% 1% 1% 1%;
         position: relative;
